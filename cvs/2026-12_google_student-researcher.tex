@@ -1,0 +1,51 @@
+% Google Student Researcher 2027 (EMEA): one application for all Google research teams, including DeepMind
+% https://www.google.com/about/careers/applications/jobs/results/86733690079453894-student-researcher-2027
+\documentclass[letter,10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{TLCresume}
+
+\input{contacts}
+\input{_header}
+\publicationstrue
+\pubdetailsfalse
+\begin{document}
+
+\section{Research Summary}
+\begin{tabular}{p{6.5em} p{0em} p{47.5em}}
+\skills{Highlights} & & \begin{tabular}[t]{@{}p{47.5em}@{}}
+    \uline{ICML 2026 paper} on masked diffusion LMs: \href{https://arxiv.org/abs/2510.08369}{G-Star} (poster) \\
+    \uline{RL unmask + remask policy} for LLaDA-8B: 61\% on GSM8K in 16 sampling steps (paper in preparation) \\
+    \uline{Co-supervising 3 MSc theses} as a 1st year PhD student \\
+    \uline{IOI national team candidate}; 8th in the national Mathematics olympiad out of 1M participants
+\end{tabular} \\
+\skills{Topics}\rule{0pt}{\dimexpr0.7\baselineskip+3pt\relax} & & \begin{tabular}[t]{@{}p{10.3em}@{}p{37.2em}@{}}
+    \textit{Diffusion LMs} & Masked and continuous (latent) diffusion, remasking, RL for sampling policies \\
+    \textit{Efficient LLM inference} & Speculative Decoding, Flow Maps, Consistency, Inference-Time Scaling
+\end{tabular} \\
+\skills{Skills}\rule{0pt}{\dimexpr0.7\baselineskip+3pt\relax} & & \begin{tabular}[t]{@{}p{10.3em}@{}p{37.2em}@{}}
+    \textit{Libraries} & PyTorch, Hugging Face Transformers (Qwen, LLaMA) \\
+    \textit{Training / inference} & Multi-node SLURM (DDP/FSDP), DeepSpeed, FlashAttention, bf16, vLLM/SGLang
+\end{tabular} \\
+\skills{Availability}\rule{0pt}{\dimexpr0.7\baselineskip+3pt\relax} & & \begin{tabular}[t]{@{}p{47.5em}@{}}
+    2027, start anytime; 3--6 months; full- or part-time; PhD student until 2029
+\end{tabular}
+\end{tabular}% no trailing space: the table is wider than the line
+
+\section{Research Experience}
+\input{sections/experience_research_dlm}
+
+\input{sections/experience_research_internships}
+
+\section{Publications}
+\input{sections/publications}
+
+\section{Education}
+\input{sections/education}
+
+\section{Industry Experience}
+\input{sections/experience_industry_short}
+
+\section{Competitions}
+\input{sections/competitions}
+\end{document}
