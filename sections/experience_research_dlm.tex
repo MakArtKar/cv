@@ -5,7 +5,7 @@
 \begin{zitemize}
 \item[$\rightarrow$] Masked Diffusion LMs
 \item \href{https://arxiv.org/abs/2510.08369}{G-Star} (\textbf{ICML 2026}): the model learns which already generated tokens to remask, so extra sampling steps keep improving quality
-\item RL policy that decides both which tokens to unmask and which to remask: LLaDA-8B-Instruct reaches \textbf{35 / 54 / 61\%} on GSM8K in \textbf{4 / 8 / 16 steps}, ahead of unmasking-only RL policies and confidence heuristics at a comparable step count
+\item \href{https://arxiv.org/abs/2611.22576}{ReMaRL} (arXiv 2026): RL policy that decides which tokens to unmask, keep or remask in a frozen LLaDA-8B-Instruct: \textbf{\mbox{36 / 54 / 65 / 73\%}} on GSM8K in \textbf{\mbox{4 / 8 / 16 / 32} model calls}, the best of the compared unmasking and remasking policies
 \item[$\rightarrow$] Latent Diffusion Drafters for speculative decoding: lossless acceleration of LLM inference
 \item Gaussian diffusion in a compact VAE latent space; few-step distillation with flow maps and consistency models
 \end{zitemize}
